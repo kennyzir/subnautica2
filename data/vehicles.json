@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "seamoth",
+    "name": "Seamoth",
+    "description": "Surface scout vehicle. Fast, lightweight, limited depth.",
+    "depth": "200m",
+    "hp": "500",
+    "movements": "Swims · short distance",
+    "armSlots": 0,
+    "bestFeature": "Speed and agility for surface exploration",
+    "fragments": "×2 — Shallow wrecks",
+    "buildLocation": "Mobile Vehicle Bay (surface)",
+    "buildCost": "1x Titanium 1x Glass 1x Copper Wire",
+    "upgrades": ["Depth Module MK1 (200m)", "Depth Module MK2 (300m)"],
+    "image": "/images/vehicles/seamoth.png"
+  },
+  {
+    "slug": "prawn-suit",
+    "name": "Prawn Suit",
+    "description": "Walking exo-suit. Walks seafloor, mines ore, handles combat.",
+    "depth": "900m (base) / 1,300m (MK2)",
+    "hp": "1250",
+    "movements": "Walks on seafloor · jets short hops",
+    "armSlots": 2,
+    "bestFeature": "Drill arm — mining + combat",
+    "fragments": "×4 — Aurora interior, Mountain wrecks",
+    "buildLocation": "Mobile Vehicle Bay (surface only)",
+    "buildCost": "2x Plasteel + 2x Aerogel + 1x Diamond + 1x Lead",
+    "upgrades": ["MK1 Depth Module (1,300m)", "MK2 Depth Module (same as MK1 in EA)"],
+    "image": "/images/vehicles/prawn-suit.png"
+  },
+  {
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "description": "Mobile vehicle bay. Large submarine that serves as a mobile base.",
+    "depth": "1700m+",
+    "hp": "2000",
+    "movements": "Swims slowly",
+    "armSlots": 0,
+    "bestFeature": "Vehicle bay + mobile base",
+    "fragments": "×6 — Aurora shipwreck",
+    "buildLocation": "Built in place (Aurora)",
+    "buildCost": "Large resource investment",
+    "upgrades": ["Shield Generator", "Sonar", "Fire Suppression"],
+    "image": "/images/vehicles/cyclops.png"
+  },
+  {
+    "slug": "tadpole-sub",
+    "name": "Tadpole Submarine",
+    "description": "Early game personal submarine. Unlocked through main story progression.",
+    "depth": "Variable",
+    "hp": "300",
+    "movements": "Swims · agile",
+    "armSlots": 0,
+    "bestFeature": "Story progression vehicle",
+    "fragments": "Story-gated",
+    "buildLocation": "Lifepod / Story",
+    "buildCost": "Story progression",
+    "upgrades": ["Scout Ray Chassis Upgrade"],
+    "image": "/images/vehicles/tadpole-sub.png"
+  }
+]

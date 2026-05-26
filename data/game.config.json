@@ -1,0 +1,25 @@
+{
+  "seo": {
+    "gameName": "Subnautica 2",
+    "version": "Early Access",
+    "siteName": "Subnautica 2 Wiki & Guide",
+    "description": "Complete Subnautica 2 guide: walkthroughs, resource locations, crafting recipes, creature bestiary, and vehicle upgrades. Your ultimate underwater survival companion.",
+    "keywords": ["Subnautica 2", "Subnautica 2 guide", "Subnautica 2 wiki", "Subnautica 2 crafting", "Subnautica 2 resources"]
+  },
+  "nav": [
+    { "label": "Walkthrough", "href": "/walkthrough" },
+    { "label": "Resources", "href": "/resources" },
+    { "label": "Creatures", "href": "/creatures" },
+    { "label": "Crafting", "href": "/crafting" },
+    { "label": "Vehicles", "href": "/vehicles" },
+    { "label": "Biomes", "href": "/biomes" }
+  ],
+  "social": {
+    "steamUrl": "https://store.steampowered.com/app/1962700/Subnautica_2/",
+    "image": "/og-image.png"
+  },
+  "schema": {
+    "siteName": "Subnautica 2 Wiki & Guide",
+    "siteUrl": "https://subnautica2guide.com"
+  }
+}

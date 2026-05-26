@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "reaper-leviathan",
+    "name": "Reaper Leviathan",
+    "type": "Leviathan",
+    "danger": "Extreme",
+    "description": "Large aggressive predator. Known to grab Prawn Suits and shake players out. Extremely dangerous in early game.",
+    "drops": [],
+    "location": "Various deep biomes",
+    "image": "/images/creatures/reaper-leviathan.png"
+  },
+  {
+    "slug": "collector-leviathan",
+    "name": "Collector Leviathan",
+    "type": "Leviathan",
+    "danger": "High",
+    "description": "Ancient leviathan that roams the deeper waters. Can be scanned for lore and data.",
+    "drops": ["Collector Leviathan Sample"],
+    "location": "Deep ocean areas",
+    "image": "/images/creatures/collector-leviathan.png"
+  },
+  {
+    "slug": "shiver-leviathan",
+    "name": "Shiver Leviathan",
+    "type": "Leviathan",
+    "danger": "High",
+    "description": "Subnautica 2 introduced leviathan with unique appearance and behavior patterns.",
+    "drops": [],
+    "location": "Unknown biomes",
+    "image": "/images/creatures/shiver-leviathan.png"
+  },
+  {
+    "slug": "coral-crab",
+    "name": "Coral Crab",
+    "type": "Small fauna",
+    "danger": "None",
+    "description": "Harmless crustacean found near coral structures. Scan for data entries.",
+    "drops": [],
+    "location": "Coral biomes",
+    "image": "/images/creatures/coral-crab.png"
+  },
+  {
+    "slug": "jelly-ray",
+    "name": "Jelly Ray",
+    "type": "Small fauna",
+    "danger": "None",
+    "description": "Peaceful gliding creature. Non-aggressive and found in open waters.",
+    "drops": [],
+    "location": "Open ocean",
+    "image": "/images/creatures/jelly-ray.png"
+  },
+  {
+    "slug": "oxygen-tunic",
+    "name": "Oxygen Tunic",
+    "type": "Flora",
+    "danger": "None",
+    "description": "Large blue plant that spits out oxygen bubbles when approached. Essential for underwater exploration in caves.",
+    "drops": [],
+    "location": "Cave entrances",
+    "image": "/images/creatures/oxygen-tunic.png"
+  },
+  {
+    "slug": "acidic-raion",
+    "name": "Acidic Raion",
+    "type": "Flora",
+    "danger": "Medium",
+    "description": "Pink plant that expels toxic gas when its outer casings are removed prematurely. Inner gel sac is collectible.",
+    "drops": ["Acidic Raion Pouch"],
+    "location": "Lifepod cave",
+    "image": "/images/creatures/acidic-raion.png"
+  },
+  {
+    "slug": "deepwing",
+    "name": "Deepwing",
+    "type": "Fauna",
+    "danger": "None",
+    "description": "Wing-like creature that glides through deep waters. Eggs can be found for collection.",
+    "drops": ["Deepwing Egg"],
+    "location": "Deep biomes",
+    "image": "/images/creatures/deepwing.png"
+  },
+  {
+    "slug": "lucifer-rotsac",
+    "name": "Lucifer Rotsac",
+    "type": "Flora",
+    "danger": "None",
+    "description": "Unique creature/flora hybrid. Can be harvested for specific resources.",
+    "drops": [],
+    "location": "Various",
+    "image": "/images/creatures/lucifer-rotsac.png"
+  },
+  {
+    "slug": "ghost-leviathan",
+    "name": "Ghost Leviathan",
+    "type": "Leviathan",
+    "danger": "Extreme",
+    "description": "Bioluminescent massive creature found in the deepest trenches.",
+    "drops": [],
+    "location": "Lava Zone",
+    "image": "/images/creatures/ghost-leviathan.png"
+  }
+]

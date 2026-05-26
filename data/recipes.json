@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "survival-multitool",
+    "name": "Survival Multitool",
+    "category": "Equipment",
+    "ingredients": ["3x Titanium"],
+    "output": "Tool for shredding fibers, breaking down plants and coral",
+    "description": "Crafted from 3 Titanium. Essential for breaking down plants, coral, and debris efficiently."
+  },
+  {
+    "slug": "scanner",
+    "name": "Scanner",
+    "category": "Tools",
+    "ingredients": ["2x Titanium", "2x Quartz", "1x Basic Battery"],
+    "output": "Device for logging and identifying materials",
+    "description": "Crafted from Titanium, Quartz, and Basic Battery. Vital for locating and identifying key materials."
+  },
+  {
+    "slug": "flashlight",
+    "name": "Flashlight",
+    "category": "Tools",
+    "ingredients": ["2x Titanium", "1x Quartz", "1x Basic Battery"],
+    "output": "Light source for dark areas",
+    "description": "Provides illumination in dark underwater environments."
+  },
+  {
+    "slug": "habitat-builder",
+    "name": "Habitat Builder",
+    "category": "Tools",
+    "ingredients": ["2x Titanium", "1x Glass", "1x Basic Battery", "1x Copper Wire"],
+    "output": "Base construction tool",
+    "description": "Essential tool for building underwater bases and structures."
+  },
+  {
+    "slug": "basic-fins",
+    "name": "Basic Fins",
+    "category": "Equipment",
+    "ingredients": ["2x Rubber", "2x Fiber"],
+    "output": "Swim speed increase",
+    "description": "Crafted from Rubber and Fiber. Allows faster swimming in water."
+  },
+  {
+    "slug": "improved-fins",
+    "name": "Improved Fins",
+    "category": "Equipment",
+    "ingredients": ["1x Basic Fins", "1x Fiber Mesh", "2x Conduit Crystal"],
+    "output": "Better swim speed increase",
+    "description": "Upgraded fins with significantly improved speed."
+  },
+  {
+    "slug": "standard-air-tank",
+    "name": "Standard Air Tank",
+    "category": "Equipment",
+    "ingredients": ["2x Titanium", "1x Rubber", "2x Silver"],
+    "output": "Extended oxygen capacity",
+    "description": "Standard air tank. Finding Silver early is arduous but essential for longer dives."
+  },
+  {
+    "slug": "high-capacity-air-tank",
+    "name": "High Capacity Air Tank",
+    "category": "Equipment",
+    "ingredients": ["1x Standard Air Tank", "1x Plasteel Ingot"],
+    "output": "Much longer oxygen supply",
+    "description": "Significantly extends underwater survival time."
+  },
+  {
+    "slug": "rebreather",
+    "name": "Rebreather",
+    "category": "Equipment",
+    "ingredients": ["2x Fiber Mesh", "1x System Chip"],
+    "output": "Reduced oxygen consumption",
+    "description": "Extends time between breaths underwater."
+  },
+  {
+    "slug": "basic-battery",
+    "name": "Basic Battery",
+    "category": "Component",
+    "ingredients": ["2x Copper", "1x Acidic Raion Pouch"],
+    "output": "Power source for tools",
+    "description": "Basic power cell. Copper is found in caves, Acidic Raion Pouch from pink flora."
+  },
+  {
+    "slug": "repair-tool",
+    "name": "Repair Tool",
+    "category": "Tools",
+    "ingredients": ["1x Titanium Ingot", "1x Wiring Kit", "1x Basic Battery", "1x Sulfur"],
+    "output": "Base and equipment repair",
+    "description": "Used to repair damaged base components and equipment."
+  }
+]

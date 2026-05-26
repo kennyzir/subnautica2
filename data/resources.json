@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "titanium",
+    "name": "Titanium",
+    "description": "The most common resource in Subnautica 2. Found everywhere in the ocean floor and caves.",
+    "locations": ["Ocean floor crevices", "Cave networks", "Near Angel Comb areas"],
+    "usedIn": ["Survival Multitool", "Scanner", "Standard Air Tank", "Habitat Builder"],
+    "image": "/images/resources/titanium.png",
+    "type": "metal"
+  },
+  {
+    "slug": "quartz",
+    "name": "Quartz",
+    "description": "Jagged and translucent ore found inside and near large Coral structures.",
+    "locations": ["Inside coral structures", "Near large coral spheres", "Coral Biomes"],
+    "usedIn": ["Scanner", "Flashlight", "Habitat Builder"],
+    "image": "/images/resources/quartz.png",
+    "type": "mineral"
+  },
+  {
+    "slug": "copper",
+    "name": "Copper",
+    "description": "Found in caves and underneath large rocky arches. Best source is the small cave directly underneath the Lifepod.",
+    "locations": ["Cave walls and ceilings", "Under rocky arches", "Lifepod cave"],
+    "usedIn": ["Basic Battery", "Copper Wire"],
+    "image": "/images/resources/copper.png",
+    "type": "metal"
+  },
+  {
+    "slug": "silver",
+    "name": "Silver",
+    "description": "Arduous to find early game. Located in caves and rocky areas.",
+    "locations": ["Cave deposits", "Deep rocky arches"],
+    "usedIn": ["Standard Air Tank"],
+    "image": "/images/resources/silver.png",
+    "type": "metal"
+  },
+  {
+    "slug": "lead",
+    "name": "Lead",
+    "description": "Essential early-game metal found near the Lifepod area.",
+    "locations": ["Near Lifepod", "Shallow caves"],
+    "usedIn": ["Survival Multitool fragments"],
+    "image": "/images/resources/lead.png",
+    "type": "metal"
+  },
+  {
+    "slug": "lithium",
+    "name": "Lithium",
+    "description": "Deep ocean resource needed for advanced equipment.",
+    "locations": ["Deep biome areas"],
+    "usedIn": ["High Capacity Air Tank"],
+    "image": "/images/resources/lithium.png",
+    "type": "mineral"
+  },
+  {
+    "slug": "sulfur",
+    "name": "Sulfur",
+    "description": "Found in volcanic and deep areas. Used for advanced crafting.",
+    "locations": ["Volcanic biomes", "Deep caves"],
+    "usedIn": ["Repair Tool"],
+    "image": "/images/resources/sulfur.png",
+    "type": "mineral"
+  },
+  {
+    "slug": "gold",
+    "name": "Gold",
+    "description": "Precious metal found in specific cave systems.",
+    "locations": ["Cave systems", "Deep deposits"],
+    "usedIn": ["Advanced electronics"],
+    "image": "/images/resources/gold.png",
+    "type": "metal"
+  },
+  {
+    "slug": "salt",
+    "name": "Salt",
+    "description": "Common resource found in shallow waters. Used for water purification.",
+    "locations": ["Shallow waters", "Beaches"],
+    "usedIn": ["Water purification"],
+    "image": "/images/resources/salt.png",
+    "type": "organic"
+  },
+  {
+    "slug": "celestine",
+    "name": "Celestine",
+    "description": "Gaseous resource found in specific deep locations.",
+    "locations": ["Deep locations"],
+    "usedIn": ["Oxygen-related upgrades"],
+    "image": "/images/resources/celestine.png",
+    "type": "mineral"
+  },
+  {
+    "slug": "rubber",
+    "name": "Rubber",
+    "description": "Organic material from flora. Used in basic equipment crafting.",
+    "locations": ["Flora samples", "Shallow waters"],
+    "usedIn": ["Basic Fins", "Standard Air Tank"],
+    "image": "/images/resources/rubber.png",
+    "type": "organic"
+  },
+  {
+    "slug": "fiber-mesh",
+    "name": "Fiber Mesh",
+    "description": "Crafted material for equipment upgrades.",
+    "locations": ["Crafted from flora"],
+    "usedIn": ["Rebreather", "Improved Fins"],
+    "image": "/images/resources/fiber-mesh.png",
+    "type": "crafted"
+  },
+  {
+    "slug": "plasteel-ingot",
+    "name": "Plasteel Ingot",
+    "description": "Advanced material for high-tier equipment. Processed from raw materials.",
+    "locations": ["Processed in base"],
+    "usedIn": ["High Capacity Air Tank", "Prawn Suit MK1"],
+    "image": "/images/resources/plasteel-ingot.png",
+    "type": "crafted"
+  },
+  {
+    "slug": "diamond",
+    "name": "Diamond",
+    "description": "Rare mineral for the most advanced equipment.",
+    "locations": ["Deep caves", "Mining required"],
+    "usedIn": ["Prawn Suit"],
+    "image": "/images/resources/diamond.png",
+    "type": "mineral"
+  },
+  {
+    "slug": "aerogel",
+    "name": "Aerogel",
+    "description": "Lightweight material for vehicle and equipment builds.",
+    "locations": ["Processed materials"],
+    "usedIn": ["Prawn Suit"],
+    "image": "/images/resources/aerogel.png",
+    "type": "crafted"
+  }
+]
